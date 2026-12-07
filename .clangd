@@ -1,0 +1,6 @@
+# clangd : utilise la base de compilation du build MinGW (linux/build)
+CompileFlags:
+  CompilationDatabase: linux/build
+  # clang ne sait pas lire les .gch de gcc : on garde le -include du pch en texte
+  Remove: [-Winvalid-pch]
+  Add: [--target=x86_64-w64-mingw32]

@@ -1,0 +1,5 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/linux",
+    "cmake.buildDirectory": "${workspaceFolder}/linux/build",
+    "cmake.configureArgs": ["-DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/linux/mingw-toolchain.cmake"]
+}

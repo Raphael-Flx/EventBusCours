@@ -1,0 +1,97 @@
+{
+    "projects": {
+        "39D61AB2-5314-1041-002F-6AB62A192538": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": ["48301CE7-7BBD-233D-0FE7-52D917DD6538"],
+            "dependents": [],
+            "name": "EventBusEx",
+            "property-lib": false,
+            "property-pch": false,
+            "property-vcpkg": false,
+            "property-window": true
+        },
+        "48301CE7-7BBD-233D-0FE7-52D917DD6538": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": ["484418D1-1E6E-5738-01A7-2EE260CF209D"],
+            "dependents": [],
+            "name": "cpu-engine",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "483A1ADC-4D15-3D3B-08C7-00DD3C5642EA": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [],
+            "name": "cpu-core",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "484418D1-1E6E-5738-01A7-2EE260CF209D": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": ["483A1ADC-4D15-3D3B-08C7-00DD3C5642EA"],
+            "dependents": [],
+            "name": "cpu-render",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        }    },
+    "projects_name_to_guid": {
+        "EventBusEx" : "39D61AB2-5314-1041-002F-6AB62A192538",
+       "cpu-core": "483A1ADC-4D15-3D3B-08C7-00DD3C5642EA",
+        "cpu-engine": "48301CE7-7BBD-233D-0FE7-52D917DD6538",
+        "cpu-render": "484418D1-1E6E-5738-01A7-2EE260CF209D"
+    },
+    "solution_guid": "09897670-78A6-6932-7C36-769D08BF3B47",
+    "solution_name": "TutoEventBus",
+    "startup_project": "",
+    "version": "2.0"
+}
