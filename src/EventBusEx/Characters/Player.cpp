@@ -1,4 +1,5 @@
 #include "Player.h"
+#include "EventBus.h"
 
 void Player::init(const XMFLOAT3& _pos)
 {
@@ -47,7 +48,11 @@ void Player::onCollision(cpu_entity* _other)
 
     takeDamage(m_contactDamage);
     m_hitTimer = m_hitCooldown;
-    SoundManager::getInstance().play("hit");
+
+    HitEvent* hitEvent = new HitEvent;
+    hitEvent->hp = getHpRatio();
+
+    EventBus::getInstance().AddEvent<HitEvent>(hitEvent);
 }
 
 void Player::takeDamage(float _amount)

@@ -1,4 +1,15 @@
 #include "SoundManager.h"
+#include "EventBus.h"
+
+SoundManager::SoundManager()
+{
+    EventBus::getInstance().AddListener<HitEvent>([this](EventClass* eventClass)
+        {
+            HitEvent* hitEvent = static_cast<HitEvent*> (eventClass);
+
+            play("hit", 1 - hitEvent->hp);
+        });
+}
 
 bool SoundManager::load(const std::string& _name, const char* _path)
 {
@@ -18,6 +29,7 @@ bool SoundManager::load(const std::string& _name, const char* _path)
 
     sound->player.SetSound(&sound->sound);
     m_sounds.emplace(_name, std::move(sound));
+
     return true;
 }
 

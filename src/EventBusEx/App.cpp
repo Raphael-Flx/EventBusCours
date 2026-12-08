@@ -1,7 +1,6 @@
 #include "App.h"
 #include "Audio/SoundManager.h"
 #include "Scenes/DemoScene.h"
-#include "cpu-core.h"
 #include "cpu-engine/cpu-engine.h"
 
 App::App()

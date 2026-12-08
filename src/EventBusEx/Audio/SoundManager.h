@@ -16,7 +16,7 @@ private:
 
     std::unordered_map<std::string, std::unique_ptr<Sound>> m_sounds;
 
-    SoundManager() = default;
+    SoundManager();
 
 public:
     SoundManager(const SoundManager&) = delete;
